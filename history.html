@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Activity & Location History</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+.history-container{
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.history-table{
+width:95%;
+max-width:1000px;
+margin:40px auto;
+border-collapse:collapse;
+background:rgba(255,255,255,0.05);
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.history-table th{
+background:#0072ff;
+padding:15px;
+font-weight:600;
+}
+
+.history-table td{
+padding:15px;
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.history-table tr:hover{
+background:rgba(255,255,255,0.08);
+}
+
+.status-safe{
+color:#00ff9d;
+font-weight:bold;
+}
+
+.status-warning{
+color:#ffcc00;
+font-weight:bold;
+}
+
+.status-danger{
+color:#ff4d4d;
+font-weight:bold;
+}
+
+.back-btn{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="history-container">
+
+<h1>Daily Movement & Obstacle History</h1>
+
+<p style="opacity:0.8;">
+Guardian can review blind user movement and safety events
+</p>
+
+<table class="history-table">
+
+<tr>
+<th>Date</th>
+<th>Time</th>
+<th>Location</th>
+<th>Detected Event</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>12 Mar 2026</td>
+<td>10:20 AM</td>
+<td>Nashik Road</td>
+<td>🚗 Car Detected</td>
+<td class="status-warning">Warning</td>
+</tr>
+
+<tr>
+<td>12 Mar 2026</td>
+<td>10:28 AM</td>
+<td>College Gate</td>
+<td>🧍 Person Detected</td>
+<td class="status-warning">Warning</td>
+</tr>
+
+<tr>
+<td>12 Mar 2026</td>
+<td>10:35 AM</td>
+<td>Market Area</td>
+<td>🐕 Animal Detected</td>
+<td class="status-warning">Warning</td>
+</tr>
+
+<tr>
+<td>12 Mar 2026</td>
+<td>10:40 AM</td>
+<td>City Center</td>
+<td>🧱 Wall Detected</td>
+<td class="status-warning">Warning</td>
+</tr>
+
+<tr>
+<td>12 Mar 2026</td>
+<td>10:45 AM</td>
+<td>Bus Stand</td>
+<td>💧 Water Detected</td>
+<td class="status-danger">Danger</td>
+</tr>
+
+<tr>
+<td>12 Mar 2026</td>
+<td>10:52 AM</td>
+<td>Main Road</td>
+<td>✔ Path Clear</td>
+<td class="status-safe">Safe</td>
+</tr>
+
+<tr>
+<td>11 Mar 2026</td>
+<td>5:10 PM</td>
+<td>College Road</td>
+<td>🧍 Person Detected</td>
+<td class="status-warning">Warning</td>
+</tr>
+
+<tr>
+<td>11 Mar 2026</td>
+<td>5:20 PM</td>
+<td>Park Area</td>
+<td>✔ Safe Walking</td>
+<td class="status-safe">Safe</td>
+</tr>
+
+</table>
+
+<button class="back-btn" onclick="goBack()">⬅ Back to Dashboard</button>
+
+</div>
+
+<script>
+
+function goBack(){
+window.location.href="dashboard.html"
+}
+
+</script>
+
+</body>
+
+</html>

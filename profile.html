@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Profile - VisionAssist</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+.profile-container{
+padding:40px;
+text-align:center;
+color:white;
+}
+
+.profile-card{
+max-width:700px;
+margin:40px auto;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+border-radius:15px;
+padding:35px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.profile-img{
+width:120px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.profile-card h2{
+margin-bottom:20px;
+}
+
+.profile-info{
+text-align:left;
+margin-top:20px;
+}
+
+.profile-info p{
+margin:12px 0;
+font-size:17px;
+}
+
+.device-box{
+margin-top:30px;
+padding:20px;
+background:rgba(0,0,0,0.25);
+border-radius:10px;
+}
+
+.battery{
+color:#00ff9d;
+font-weight:bold;
+}
+
+.back-btn{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="profile-container">
+
+<h1>User & Device Profile</h1>
+
+<div class="profile-card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="profile-img">
+
+<h2>Blind User Information</h2>
+
+<div class="profile-info">
+
+<p><strong>Name:</strong> Rahul Sharma</p>
+
+<p><strong>Age:</strong> 42</p>
+
+<p><strong>City:</strong> Nashik</p>
+
+<p><strong>Guardian:</strong> Anil Sharma</p>
+
+<p><strong>Guardian Phone:</strong> +91 9876543210</p>
+
+<p><strong>Emergency Contact:</strong> +91 9123456780</p>
+
+</div>
+
+<div class="device-box">
+
+<h3>Smart Stick Device Information</h3>
+
+<p><strong>Device ID:</strong> SS-2045-VISION</p>
+
+<p><strong>Battery Status:</strong> <span class="battery">85% Charged 🔋</span></p>
+
+<p><strong>Connectivity:</strong> GPS + GSM Active</p>
+
+<p><strong>Last Sync:</strong> 5 minutes ago</p>
+
+</div>
+
+<button class="back-btn" onclick="goBack()">⬅ Back to Dashboard</button>
+
+</div>
+
+</div>
+
+<script>
+
+function goBack(){
+window.location.href="dashboard.html"
+}
+
+</script>
+
+</body>
+
+</html>

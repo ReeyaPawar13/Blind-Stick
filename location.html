@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Live Tracking - VisionAssist</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+.tracking-container{
+padding:40px;
+text-align:center;
+color:white;
+}
+
+#map{
+height:450px;
+width:90%;
+max-width:900px;
+margin:auto;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.tracking-info{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.track-card{
+background:linear-gradient(145deg,#1f3b4d,#2e5871);
+padding:20px;
+width:200px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+.back-btn{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="tracking-container">
+
+<h1>Live Location Tracking</h1>
+
+<p style="opacity:0.8;">Monitor the real time location of the blind user</p>
+
+<div id="map"></div>
+
+<div class="tracking-info">
+
+<div class="track-card">
+<h3>📍 Current City</h3>
+<p>Nashik</p>
+</div>
+
+<div class="track-card">
+<h3>🚶 Status</h3>
+<p>Walking</p>
+</div>
+
+<div class="track-card">
+<h3>📡 GPS Signal</h3>
+<p>Strong</p>
+</div>
+
+<div class="track-card">
+<h3>🕒 Last Updated</h3>
+<p>Just Now</p>
+</div>
+
+</div>
+
+<button class="back-btn" onclick="goBack()">⬅ Back to Dashboard</button>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+
+var map = L.map('map').setView([19.9975, 73.7898], 13);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+attribution: '© OpenStreetMap'
+}).addTo(map);
+
+var userIcon = L.icon({
+iconUrl: "https://cdn-icons-png.flaticon.com/512/149/149071.png",
+iconSize: [40,40]
+});
+
+var marker = L.marker([19.9975, 73.7898], {icon:userIcon}).addTo(map);
+
+marker.bindPopup("Blind User Current Location").openPopup();
+
+function goBack(){
+window.location.href="dashboard.html"
+}
+
+</script>
+
+</body>
+
+</html>

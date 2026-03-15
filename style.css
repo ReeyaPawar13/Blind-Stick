@@ -1,0 +1,178 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+}
+
+/* ---------- LOGIN PAGE ---------- */
+
+.background{
+position:absolute;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+gap:100px;
+padding:20px;
+}
+
+.left-section{
+color:white;
+max-width:400px;
+text-align:center;
+}
+
+.left-section h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.tagline{
+font-size:18px;
+margin-bottom:20px;
+opacity:0.9;
+}
+
+.blind-icon{
+width:120px;
+margin:20px 0;
+}
+
+.description{
+font-size:15px;
+line-height:1.6;
+opacity:0.8;
+}
+
+.login-box{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+padding:40px;
+border-radius:15px;
+width:300px;
+color:white;
+box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+
+.login-box h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.login-box input,
+.login-box select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:8px;
+outline:none;
+}
+
+.login-box button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-box button:hover{
+transform:scale(1.05);
+}
+
+/* ---------- DASHBOARD ---------- */
+
+.dashboard{
+padding:40px;
+text-align:center;
+min-height:100vh;
+color:white;
+}
+
+.dashboard-title{
+font-size:42px;
+margin-bottom:10px;
+letter-spacing:1px;
+}
+
+.status-cards{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+margin-bottom:50px;
+}
+
+.card{
+background:linear-gradient(145deg,#1f3b4d,#2e5871);
+padding:30px;
+border-radius:18px;
+width:240px;
+box-shadow:0 15px 40px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+.card img{
+width:65px;
+margin-bottom:10px;
+}
+
+.card h2{
+font-size:20px;
+margin-bottom:8px;
+}
+
+.card p{
+font-size:32px;
+font-weight:600;
+}
+
+.features-title{
+margin-bottom:25px;
+font-size:28px;
+}
+
+.features{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.feature-card{
+background:linear-gradient(145deg,#ffffff,#f2f2f2);
+padding:35px;
+width:190px;
+border-radius:14px;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+color:#333;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.feature-card:hover{
+transform:scale(1.08);
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emergency Monitoring - VisionAssist</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+.emergency-container{
+text-align:center;
+padding:50px;
+color:white;
+}
+
+.alert-box{
+background:linear-gradient(145deg,#8b0000,#ff0000);
+padding:25px;
+border-radius:15px;
+width:400px;
+margin:auto;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.alert-box h2{
+margin-bottom:10px;
+}
+
+.sos-status{
+font-size:20px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.emergency-options{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.option-card{
+background:linear-gradient(145deg,#1f3b4d,#2e5871);
+padding:25px;
+width:200px;
+border-radius:14px;
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+cursor:pointer;
+transition:0.3s;
+}
+
+.option-card:hover{
+transform:scale(1.08);
+}
+
+.back-btn{
+margin-top:40px;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="emergency-container">
+
+<h1>Emergency Alert System</h1>
+
+<p style="opacity:0.8;">
+Guardian monitoring panel for blind user safety
+</p>
+
+<div class="alert-box">
+
+<h2>🚨 SOS Alert</h2>
+
+<p>The blind user has pressed the SOS button on the smart stick.</p>
+
+<p class="sos-status">Status: Waiting for Guardian Action</p>
+
+</div>
+
+<div class="emergency-options">
+
+<div class="option-card" onclick="callUser()">
+📞<br><br>
+Call Blind User
+</div>
+
+<div class="option-card" onclick="sendHelp()">
+🚑<br><br>
+Send Help Alert
+</div>
+
+<div class="option-card" onclick="trackUser()">
+📍<br><br>
+Track User Location
+</div>
+
+<div class="option-card" onclick="shareLocation()">
+📩<br><br>
+Share Location with Family
+</div>
+
+</div>
+
+<button class="back-btn" onclick="goBack()">⬅ Back to Dashboard</button>
+
+</div>
+
+<script>
+
+function callUser(){
+alert("Calling the blind user...");
+}
+
+function sendHelp(){
+alert("Emergency help alert sent to nearby contacts!");
+}
+
+function trackUser(){
+window.location.href="location.html"
+}
+
+function shareLocation(){
+alert("Location shared with family members.");
+}
+
+function goBack(){
+window.location.href="dashboard.html"
+}
+
+</script>
+
+</body>
+
+</html>

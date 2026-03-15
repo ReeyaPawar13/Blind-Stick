@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Voice Assistant - VisionAssist</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+.voice-container{
+text-align:center;
+padding:60px;
+color:white;
+}
+
+.mic-btn{
+margin-top:40px;
+width:120px;
+height:120px;
+border-radius:50%;
+border:none;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+font-size:40px;
+color:white;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.mic-btn:hover{
+transform:scale(1.1);
+}
+
+.voice-text{
+margin-top:30px;
+font-size:20px;
+opacity:0.9;
+}
+
+.command-box{
+margin-top:40px;
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:10px;
+display:inline-block;
+text-align:left;
+}
+
+.command-box p{
+margin:8px 0;
+}
+
+.back-btn{
+margin-top:40px;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="voice-container">
+
+<h1>🎤 Voice Assistant Mode</h1>
+
+<p>Blind users can control the system using voice commands</p>
+
+<button class="mic-btn" onclick="startListening()">🎙</button>
+
+<div class="voice-text" id="voiceText">
+Tap the microphone and speak
+</div>
+
+<div class="command-box">
+
+<h3>Available Commands</h3>
+
+<p>🗣 "Where am I"</p>
+<p>🗣 "Send SOS"</p>
+<p>🗣 "Call Guardian"</p>
+<p>🗣 "Help me"</p>
+
+</div>
+
+<button class="back-btn" onclick="goBack()">⬅ Back to Dashboard</button>
+
+</div>
+
+<script>
+
+function speak(text){
+let speech = new SpeechSynthesisUtterance(text);
+speech.lang = "en-US";
+speech.rate = 1;
+speech.pitch = 1;
+window.speechSynthesis.speak(speech);
+}
+
+function startListening(){
+
+const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+
+recognition.lang = "en-US";
+
+recognition.start();
+
+document.getElementById("voiceText").innerText = "Listening...";
+
+recognition.onresult = function(event){
+
+let command = event.results[0][0].transcript.toLowerCase();
+
+document.getElementById("voiceText").innerText = "You said: " + command;
+
+if(command.includes("where am i")){
+speak("You are currently near Nashik city center. Your guardian can see your location.");
+}
+
+else if(command.includes("send sos")){
+speak("Emergency alert sent to guardian.");
+alert("🚨 SOS Sent to Guardian!");
+}
+
+else if(command.includes("call guardian")){
+speak("Calling your guardian now.");
+alert("📞 Calling Guardian...");
+}
+
+else if(command.includes("help")){
+speak("Do not worry. Your guardian has been notified.");
+}
+
+else{
+speak("Command not recognized. Please try again.");
+}
+
+}
+
+}
+
+function goBack(){
+window.location.href="dashboard.html"
+}
+
+</script>
+
+</body>
+
+</html>
